@@ -3,7 +3,7 @@ Description=TCP to PTY terminal service for the TCS serial line interface
 After=network.target
 
 [Service]
-ExecStart= /usr/bin/socat STDIN PTY,raw,echo=0,link=/tmp/tcs0,umask=0660
+ExecStart= /usr/bin/socat STDIN PTY,raw,echo=0,link=/tmp/tcs0,umask=660
 StandardInput=socket
 StandardOutput=socket
 StandardError=journal

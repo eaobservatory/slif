@@ -28,13 +28,13 @@ The number of accepted connections and the current connection status are of part
 
 Usually the TCS is that which connects on the TCP port which then causes the symlink /tmp/tcs0 to be created.
 
-We can simulate this connection using net cat
+We can simulate this connection using Ncat.
 
 ```
 $ nc <host>:1987
 ```
 
-Now you can echo serial commands into /tmp/tcs0, which should show up in net cat.
+Now you can echo serial commands into /tmp/tcs0, which should show up in Ncat.
 
 ```
 $ echo "Hello world" > /tmp/tcs0

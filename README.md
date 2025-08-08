@@ -1,3 +1,7 @@
+# Serial Line Interface
+
+<img src="svg/diagram.svg" alt="system diagram"/>
+
 # Setup
 
 ```
@@ -39,5 +43,3 @@ Now you can echo serial commands into /tmp/tcs0, which should show up in Ncat.
 ```
 $ echo "Hello world" > /tmp/tcs0
 ```
-
-<img src="svg/diagram.svg" alt="system diagram"/>

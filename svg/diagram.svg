@@ -42,7 +42,6 @@
 <!-- user -->
 <g id="node4" class="node">
 <title>user</title>
-<polygon fill="none" stroke="#000000" points="147.8893,-36 93.8893,-36 93.8893,0 147.8893,0 147.8893,-36"/>
 <text text-anchor="middle" x="120.8893" y="-14.3" font-family="Times,serif" font-size="14.00" fill="#000000">User</text>
 </g>
 <!-- scs&#45;&#45;user -->

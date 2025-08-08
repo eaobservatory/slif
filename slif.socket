@@ -1,0 +1,9 @@
+[Unit]
+Description=Socket for TCP to PTY, TCS serial line interface
+
+[Socket]
+ListenStream=1987
+Accept=yes
+
+[Install]
+WantedBy=sockets.target

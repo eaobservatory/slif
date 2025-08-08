@@ -5,6 +5,7 @@
 # Setup
 
 ```
+$ cd systemd/
 # cp slif.socket slif@.service /etc/systemd/system
 # systemctl daemon-reload
 # systemctl enable --now slif.socket

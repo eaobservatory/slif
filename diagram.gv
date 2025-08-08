@@ -1,0 +1,14 @@
+graph G {
+	node [shape=box]
+
+	tcs [label="TCS"]
+	scc [label="Serial Control Computer"]
+	scs [label="Serial Control Software", shape="oval"]
+	user [label="User"]
+
+	tcs -- scc  [label="  socat TCP/Serial relay"]
+	scc -- scs  [label="  consume socat PTY"]
+	scs -- user [label="  UI"]
+}
+
+

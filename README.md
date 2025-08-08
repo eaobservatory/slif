@@ -39,3 +39,5 @@ Now you can echo serial commands into /tmp/tcs0, which should show up in Ncat.
 ```
 $ echo "Hello world" > /tmp/tcs0
 ```
+
+<img src="diagram.svg" alt="system diagram"/>

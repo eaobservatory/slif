@@ -1,7 +1,7 @@
 # Setup
 
 ```
-# cp slif.sockt slif@.service /etc/systemd/system
+# cp slif.socket slif@.service /etc/systemd/system
 # systemctl daemon-reload
 # systemctl enable --now slif.socket
 ```

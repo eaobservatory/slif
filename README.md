@@ -15,6 +15,14 @@ In a separate console
 Check the group of the PTY that the symlink /tmp/tcs0 points to.
 The user that will send the serial TCS commands needs to be in this group!
 
+The status of the socket can be checked with,
+
+```
+# systemctl status slif.socket
+```
+
+The number of accepted connections and the current connection status are of particular interest.
+
 
 # Test Connection
 

@@ -11,15 +11,6 @@ $ cd systemd/
 # systemctl enable --now slif.socket
 ```
 
-In a separate console
-
-```
-# nc 127.0.0.1 1987
-```
-
-Check the group of the PTY that the symlink /tmp/tcs0 points to.
-The user that will send the serial TCS commands needs to be in this group!
-
 The status of the socket can be checked with,
 
 ```
@@ -27,7 +18,6 @@ The status of the socket can be checked with,
 ```
 
 The number of accepted connections and the current connection status are of particular interest.
-
 
 # Test Connection
 
@@ -43,4 +33,10 @@ Now you can echo serial commands into /tmp/tcs0, which should show up in Ncat.
 
 ```
 $ echo "Hello world" > /tmp/tcs0
+```
+
+You can read the output of commands from the remote host with cat
+
+```
+$ cat /tmp/tcs0  # test by writing text into ncat
 ```
